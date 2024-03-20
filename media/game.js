@@ -654,6 +654,12 @@
     highlightGameValidity: function (isValid) {
       if (isValid) {
         this.game.table.classList.toggle('valid-matrix', true)
+        var that = this;
+        setTimeout(function() {
+          if (that.game.table.classList.contains('valid-matrix')) {
+            that.game.table.classList.remove('valid-matrix')
+          }
+        }, 4000)
       } else {
         this.game.table.classList.toggle('invalid-matrix', true)
         setTimeout(() => {

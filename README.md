@@ -15,9 +15,10 @@ Sudoku is a logic puzzle game that involves filling a 9x9 grid with numbers from
 
 ### Feature
 ---
+- Higlight validity
 - Editor color theme mode supported including original theme of Sudoku game
 - Four game modes (Easy, Normal, Hard, Evil)
-- Scoreboard
+- Separate Scoreboard with history of wins
 
 ### Control + Command
 ---
@@ -27,3 +28,15 @@ Sudoku is a logic puzzle game that involves filling a 9x9 grid with numbers from
 ### LICENSE
 ---
 MIT
+
+<br/>
+<br/>
+<br/>
+
+# Try these too..
+<div align="center">
+    <h3>Slide Game</h3>
+    <img src="https://raw.githubusercontent.com/smartameer/vscode-slide/master/media/logo.png" width="140" />
+    <br/><br/>
+    <a href="https://marketplace.visualstudio.com/items?itemName=ameer.code-slide" style="display: inline-block;background:#107c10;width:120px;border:1px solid #107c10;color:#fff;font-weight:600;padding:8px 16px;text-decoration:none;outline:none;">Install</a>
+</div>

@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.0.9] 20-03-2024
+
+### Patch
+
+- Highlight fix
+
 ## [1.0.8] 31-12-2023
 
 ### Patch
